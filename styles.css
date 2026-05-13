@@ -1,0 +1,92 @@
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card-img-top {
+    padding: 20px;
+    height: 200px;
+    object-fit: contain;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 2rem;
+    height: 2rem;
+}
+
+#carouselUnipega .btn-outline-primary {
+    border-color: #0056b3;
+    color: #0056b3;
+}
+
+
+#carouselFiat .btn-outline-danger {
+    border-color: #dc3545;
+    color: #dc3545;
+}
+
+
+.card-img-top {
+    height: 220px;
+    object-fit: contain;
+    background-color: #fff;
+}
+
+#rodape {
+    background-color: #70707086;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.parceiros h2 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.container-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.logo-item img {
+    max-width: 120px;
+    height: auto;
+    filter: grayscale(100%);
+    transition: 0.3s;
+    opacity: 0.7;
+}
+
+.logo-item img:hover {
+    filter: grayscale(0%);
+    opacity: 1;
+}
+
+.redes-sociais a {
+    color: #333;
+    /* Cor padrão (quase preto) */
+    transition: transform 0.3s ease, color 0.3s ease;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.redes-sociais a:hover {
+    transform: translateY(-3px);
+}
+
+.redes-sociais a.insta:hover {
+    color: #E1306C !important;
+}
+
+.redes-sociais a.whats:hover {
+    color: #25D366 !important;
+}
